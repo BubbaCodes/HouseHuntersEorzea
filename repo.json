@@ -1,0 +1,20 @@
+[
+  {
+    "Author": "BubbaCodes",
+    "Name": "House Hunters - Eorzea",
+    "Description": "Browse houses for sale on your world, track plots, and get a chat alert at login when a plot matches what you are looking for.",
+    "Punchline": "Find, filter and track FFXIV houses for sale.",
+    "InternalName": "HouseHuntersEorzea",
+    "AssemblyVersion": "0.1.0.0",
+    "RepoUrl": "https://github.com/BubbaCodes/HouseHuntersEorzea",
+    "ApplicableVersion": "any",
+    "Tags": ["housing", "plots", "lottery", "utility"],
+    "DalamudApiLevel": 15,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "IconUrl": "https://raw.githubusercontent.com/BubbaCodes/HouseHuntersEorzea/main/icon.png",
+    "DownloadLinkInstall": "https://github.com/BubbaCodes/HouseHuntersEorzea/releases/latest/download/HouseHuntersEorzea.zip",
+    "DownloadLinkTesting": "https://github.com/BubbaCodes/HouseHuntersEorzea/releases/latest/download/HouseHuntersEorzea.zip",
+    "DownloadLinkUpdate": "https://github.com/BubbaCodes/HouseHuntersEorzea/releases/latest/download/HouseHuntersEorzea.zip"
+  }
+]
