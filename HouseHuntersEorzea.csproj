@@ -1,8 +1,9 @@
 <Project Sdk="Dalamud.NET.Sdk/15.0.0">
   <PropertyGroup>
-    <Version>0.1.0</Version>
+    <Version>0.1.1</Version>
     <Author>BubbaCodes</Author>
     <Name>House Hunters - Eorzea</Name>
+    <IconUrl>https://raw.githubusercontent.com/BubbaCodes/HouseHuntersEorzea/main/icon.png</IconUrl>
     <Punchline>Find, filter and track FFXIV houses for sale.</Punchline>
     <Description>Browse houses for sale on your world, track plots, and get a chat alert at login when a plot matches what you are looking for.</Description>
     <Tags>housing;plots;lottery;utility</Tags>
