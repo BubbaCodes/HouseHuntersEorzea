@@ -48,6 +48,8 @@ Placing a bid still happens at the plot's in-game placard.
 
 Listings come from [PaissaDB](https://paissadb.zhu.codes/), a community database filled in by players' game clients. House Hunters only reads it. It sends no character names, no account information, and no other personal data; the service can see your IP address and the plugin's name and version, as any website does. Refreshes are limited to a few per minute.
 
+PaissaDB numbers wards and plots from zero; House Hunters converts them to the in-game numbering, which starts at one.
+
 Because the data is crowd-sourced, some plots may be missing or old. When the end time of a plot's bidding round has already passed, its status is shown as unknown instead of guessed. Bidding start times are estimated from the end of the round and the usual round length, and are labelled as estimates.
 
 ## Known limitations

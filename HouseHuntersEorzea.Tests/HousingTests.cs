@@ -21,12 +21,12 @@ public class HousingTests
         new(world, district, ward, number, size, 3_000_000, 1_796_000_000, system, entries, phase, until);
 
     [Fact]
-    public void ParsesWorldDetailIncludingMissingLotteryFields()
+    public void ParsesWorldDetailConvertingZeroIndexedCoordinates()
     {
         const string json = """
             {"id":404,"name":"Marilith","num_open_plots":2,"oldest_plot_time":1.0,"districts":[
               {"id":339,"name":"Mist","num_open_plots":2,"oldest_plot_time":1.0,"open_plots":[
-                {"world_id":404,"district_id":339,"ward_number":10,"plot_number":7,"size":0,"price":3750000,
+                {"world_id":404,"district_id":339,"ward_number":20,"plot_number":44,"size":0,"price":3750000,
                  "last_updated_time":1796008343.23,"first_seen_time":1.0,"est_time_open_min":0.0,"est_time_open_max":0.0,
                  "purchase_system":7,"lotto_entries":0,"lotto_phase":3,"lotto_phase_until":1796655600},
                 {"world_id":404,"district_id":339,"ward_number":11,"plot_number":8,"size":1,"price":9000000,
@@ -36,8 +36,13 @@ public class HousingTests
         var detail = Housing.ParseWorldDetail(json);
         var plots = detail.Districts.Single().OpenPlots;
         Assert.Equal("Marilith", detail.Name);
+        Assert.Equal(21, plots[0].WardNumber);
+        Assert.Equal(45, plots[0].PlotNumber);
+        Assert.Equal("Mist, Ward 21, Plot 45", Housing.Location(plots[0]));
         Assert.Equal(3, plots[0].LottoPhase);
         Assert.Equal(1_796_655_600, plots[0].LottoPhaseUntil);
+        Assert.Equal(12, plots[1].WardNumber);
+        Assert.Equal(9, plots[1].PlotNumber);
         Assert.Null(plots[1].LottoPhase);
         Assert.Null(plots[1].LottoEntries);
     }

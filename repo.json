@@ -5,7 +5,7 @@
     "Description": "Browse houses for sale on your world, track plots, and get a chat alert at login when a plot matches what you are looking for.",
     "Punchline": "Find, filter and track FFXIV houses for sale.",
     "InternalName": "HouseHuntersEorzea",
-    "AssemblyVersion": "0.1.1.0",
+    "AssemblyVersion": "0.1.2.0",
     "RepoUrl": "https://github.com/BubbaCodes/HouseHuntersEorzea",
     "ApplicableVersion": "any",
     "Tags": ["housing", "plots", "lottery", "utility"],

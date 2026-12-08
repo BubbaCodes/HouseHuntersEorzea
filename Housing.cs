@@ -128,9 +128,10 @@ internal static class Housing
         return new WorldDetail(root.GetProperty("id").GetInt32(), root.GetProperty("name").GetString() ?? "", districts);
     }
 
+    // PaissaDB's ward and plot IDs are zero-indexed; the game numbers both from one.
     private static Plot ParsePlot(JsonElement plot) => new(
         plot.GetProperty("world_id").GetInt32(), plot.GetProperty("district_id").GetInt32(),
-        plot.GetProperty("ward_number").GetInt32(), plot.GetProperty("plot_number").GetInt32(),
+        plot.GetProperty("ward_number").GetInt32() + 1, plot.GetProperty("plot_number").GetInt32() + 1,
         plot.GetProperty("size").GetInt32(), plot.GetProperty("price").GetInt64(),
         plot.GetProperty("last_updated_time").GetDouble(), plot.GetProperty("purchase_system").GetInt32(),
         OptionalInt(plot, "lotto_entries"), OptionalInt(plot, "lotto_phase"), OptionalLong(plot, "lotto_phase_until"));
